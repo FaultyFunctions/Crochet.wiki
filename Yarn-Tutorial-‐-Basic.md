@@ -14,10 +14,7 @@
   - [Options](#options)
 
 # Introduction
-Yarn is a scripting language designed for writing interactive dialogue. It is designed to be easy to use for both writers and programmers. Yarn uses a couple of important concepts that you should be aware of.
-
-### Nodes
-Nodes are the basic fundamental building blocks of Yarn. Each node contains a header for metadata, and a body for dialogue content. Nodes and their connections between them are what give Yarn its flexibility and power. Although all of your dialogue can be contained within a single node, using multiple nodes leads to better organization and will make your dialogue easier to manage.
+Yarn is a scripting language designed for writing interactive dialogue. It is designed to be easy to use for both writers and programmers. Yarn uses nodes which are the basic fundamental building blocks of Yarn. Each node contains a header for metadata, and a body for dialogue content. Nodes and their connections between them are what give Yarn its flexibility and power. Although all of your dialogue can be contained within a single node, using multiple nodes leads to better organization and will make your dialogue easier to manage.
 
 # Yarn File Structure
 A simplistic breakdown of Yarn files is as follows:
