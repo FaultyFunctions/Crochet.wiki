@@ -21,31 +21,48 @@ body
 The header is separated from the body by `---` (three - symbols on a line by themselves). The node is terminated by `===` (three = symbols on a line by themselves).
 
 If you are using a visual editor, these nodes make up the little boxes you see on the canvas.
-Header
+
+&nbsp;
+
+# Header #
 
 The header contains metadata for the node, and can have as many pieces of node metadata as you wish. Metadata is created as key-value pairs. Each metadata piece has the same layout:
 
+```
 key:value
+```
 
 Every metadata piece has to go one a line by itself.
 
 An example of this: myKey:myValue has a key of myKey and a value of myValue.
-Title
+
+&nbsp;
+
+### Title ###
 
 The title header defines the name of the node. All nodes must have a title.
 
 This header will look something like title:nodename. The name of the node, in this case nodename, needs to be unique across the entire project, and can be any combination of upper or lower case letters and numbers. Node titles can’t have spaces.
 
 The value of this is case sensitive, so nodename is not the same as nodeName.
-Tags
+
+&nbsp;
+
+### Tags ###
 
 Nodes can have additional metadata about them, which you can define in the tags header. This is a space-separated list of words.
 
 Unlike the title metadata, the values don’t have to be unique.
-Body
+
+&nbsp;
+
+# Body #
 
 The body, which are the parts of the node in-between the --- and === lines, are where the bulk of your time will be spent and is where all of your dialogue will go.
-Dialogue
+
+&nbsp;
+
+### Dialogue ###
 
 The majority of your Yarn files will normally be dialogue - lines spoken by your characters in the game. Each line of dialogue is treated as a new dialogue statement by Yarn Spinner. Almost any text can go inside your dialogue.
 
