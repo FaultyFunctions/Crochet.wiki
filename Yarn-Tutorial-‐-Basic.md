@@ -3,7 +3,7 @@
 - [Yarn File Structure](#yarn-file-structure)
 - [Writing Dialogue](#writing-dialogue)
   - [Lines](#lines)
-  - [Expression](#expressions)
+  - [Expressions](#expressions)
   - [Commands](#commands)
     - [Jump](#jump)
     - [Stop](#stop)
