@@ -3,6 +3,7 @@
 - [Yarn File Structure](#Yarn-File-Structure)
 - [Writing Dialogue](#Writing-Dialogue)
   - [Lines](#Lines)
+  - [Expression](#Expressions)
   - [Commands](#Commands)
 
 # Introduction
@@ -57,5 +58,7 @@ Mae: Welcome home, Mae.
 ***Note -** The `Mae:` tag at the beginning isn't required but some users like to use tags like that at the beginning of dialogue to assign lines to different characters as a form of per-line metadata.*
 
 As you can see in this example each line is fed to the character one by one. This is generally how Yarn dialogue works and is structured. Each line within the node body is meant to be a new line of dialogue. Although some implementations of Yarn might feed multiple lines of dialogue into the game at a time. This can be useful depending on the style of game being created, but for now we'll stick to thinking about the one dialogue per line approach.
+
+## Expressions
 
 ## Commands
