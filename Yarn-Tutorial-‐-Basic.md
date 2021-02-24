@@ -1,9 +1,15 @@
 # Table of Contents
 - [Introduction](#Introduction)
 - [Yarn File Structure](#Yarn-File-Structure)
+- [Writing Dialogue](#Writing-Dialogue)
+  - [Lines](#Lines)
+  - [Commands](#Commands)
 
 # Introduction
+Yarn is a scripting language designed for writing interactive dialogue. It is designed to be easy to use for both writers and programmers. Yarn uses a couple of important concepts that you should be aware of.
 
+### Nodes
+Nodes are the basic fundamental building blocks of Yarn. Each node contains a header for metadata, and a body for dialogue content. Nodes and their connections between them are what give Yarn its flexibility and power. Although all of your dialogue can be contained within a single node, using multiple nodes leads to better organization and will make your dialogue easier to manage.
 
 # Yarn File Structure
 A simplistic breakdown of Yarn files is as follows:
@@ -35,4 +41,21 @@ My dialogue goes here.
 
 For a more advanced breakdown of Yarn file structure, please check the [Yarn Syntax Reference](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Syntax-Reference).
 
-# 
+# Writing Dialogue
+
+## Lines
+The majority of your Yarn file will normally be dialogue - lines spoken by your characters in the game. When writing dialogue within your nodes it is important to keep in mind that each line of dialogue you want to display generally corresponds to each line within the the node's body. Here is an example of dialogue and how it might be displayed within your game:
+```
+Mae: Well, this is great.
+Mae: I mean I didn't expect a party or anything
+Mae: but I figured *someone* would be here.
+Mae: ...
+Mae: Welcome home, Mae.
+```
+![lines](https://user-images.githubusercontent.com/6508045/109068255-3416ce00-76b5-11eb-9e7e-dd0e5466ef61.gif)
+<br>
+***Note -** The `Mae:` tag at the beginning isn't required but some users like to use tags like that at the beginning of dialogue to assign lines to different characters as a form of per-line metadata.*
+
+As you can see in this example each line is fed to the character one by one. This is generally how Yarn dialogue works and is structured. Each line within the node body is meant to be a new line of dialogue. Although some implementations of Yarn might feed multiple lines of dialogue into the game at a time. This can be useful depending on the style of game being created, but for now we'll stick to thinking about the one dialogue per line approach.
+
+## Commands
