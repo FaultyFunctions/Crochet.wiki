@@ -1,16 +1,17 @@
 # Table of Contents
-- [Introduction](#Introduction)
-- [Yarn File Structure](#Yarn-File-Structure)
-- [Writing Dialogue](#Writing-Dialogue)
-  - [Lines](#Lines)
-  - [Expression](#Expressions)
-  - [Commands](#Commands)
-    - [Jump](#Jump)
-    - [Stop](#Stop)
-    - [Declare](#Declare)
-    - [Set](#Set)
-    - [Flow Control](#Flow-Control)
-  - [Options](#Options)
+- [Introduction](#introduction)
+- [Yarn File Structure](#yarn-file-structure)
+- [Writing Dialogue](#writing-dialogue)
+  - [Lines](#lines)
+  - [Expression](#expressions)
+  - [Commands](#commands)
+    - [Jump](#jump)
+    - [Stop](#stop)
+    - [Declare](#declare)
+    - [Set](#set)
+    - [Flow Control](#flow-control)
+    - [Directions (Custom Commands)](#directions-custom-commands)
+  - [Options](#options)
 
 # Introduction
 Yarn is a scripting language designed for writing interactive dialogue. It is designed to be easy to use for both writers and programmers. Yarn uses a couple of important concepts that you should be aware of.
@@ -80,6 +81,8 @@ As you can see in this example each line is fed to the character one by one. Thi
 ### Set
 
 ### Flow Control
+
+### Directions (Custom Commands)
 
 ## Options
 *Description about options here*
