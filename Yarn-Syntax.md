@@ -68,37 +68,48 @@ The majority of your Yarn files will normally be dialogue - lines spoken by your
 
 Most lines of dialogue are written like the following:
 
+```
 Player: Hey, Sally.
 Sally: Oh! Hi.
 Sally: You snuck up on me.
+```
 
 In this case, we have the characters names preceding the text we want them to say. This is optional, and you can just have the dialogue if you prefer:
 
+```
 Hey, Sally.
 Oh! Hi.
 You snuck up on me.
+```
 
 If you don’t include character names, your game will need some other way of working out which line is for which character, and we leave that up to you.
-Inline Expressions
 
-Lines of dialogue can have expressions embedded inside them. These expressions will be expanded when the dialogue runner encounters them. Any expression inside { and } will be evaluated and rendered in-line with the rest of the text.
+&nbsp;
+
+### Inline Expressions ###
+
+Lines of dialogue can have expressions embedded inside them. These expressions will be expanded when the dialogue runner encounters them. Any expression inside `{` and `}` will be evaluated and rendered in-line with the rest of the text.
 
 For example, imagine you have a variable called $gold. You can display the contents of this variable to the player like this:
 
+```
 You have {$gold} gold pieces.
+```
 
 More complex expressions can be used as well. For example, you can do maths with your values:
 
-If you had twice as much gold, you'd have {$gold * 2} gold pieces!
+If you had twice as much gold, you'd have `{$gold * 2}` gold pieces!
 
 Inline expressions can be used with format functions, especially when you need to localise your text.
 Options
 
 Options are how you can move between different nodes.
 
+```
 [[Text to show to the user|NodeName]]
+```
 
-Options are broken up into two parts seperated by a vertical bar symbol (|). The first part is any text that is to be shown to the user, and the second part after the bar is the name of the node. The node name must be the name of another node somewhere else in your Yarn files, or else the program will not work. After the player selects an option the node linked, in this case NodeName, will be loaded and the story will continue from there.
+Options are broken up into two parts seperated by a vertical bar symbol (`|`). The first part is any text that is to be shown to the user, and the second part after the bar is the name of the node. The node name must be the name of another node somewhere else in your Yarn files, or else the program will not work. After the player selects an option the node linked, in this case NodeName, will be loaded and the story will continue from there.
 
 Inline expressions can be used in options.
 Learn more about options in Controlling Dialogue.
@@ -106,19 +117,26 @@ Jumps
 
 A jump tells Yarn Spinner to start running a different node. They’re not shown to the player.
 
+```
 [[NodeName]]
+```
 
 When Yarn Spinner encounters this line, it will immediately start running the contents of the NodeName node.
 Learn more about jumps in Controlling Dialogue.
-Shortcut Options
+
+&nbsp;
+
+### Shortcut Options ###
 
 Shortcut options let you create simple branching dialogue without needing to create new nodes. Each shortcut starts with the -> arrow and then the line of text that should be presented to the player.
 
+```
 Where should we go next?
 -> North
 -> South
 -> East
 -> West
+```
 
 This would show the line Where should we go next? and then the options of North, South, East, West.
 Learn more about shortcut options in Controlling Dialogue.
