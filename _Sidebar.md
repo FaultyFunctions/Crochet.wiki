@@ -1,5 +1,3 @@
-### [Introduction](https://github.com/FaultyFunctions/Crochet/wiki)
-
 ## Yarn
 - [Basic Tutorial](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Basic)
 - [Advanced Tutorial](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Advanced)
