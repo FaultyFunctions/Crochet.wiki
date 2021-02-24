@@ -21,7 +21,7 @@ Yarn Spinner will take each line, one at a time, and deliver them to the game. I
 
 &nbsp;
 
-# Quick Start #
+### Quick Start ###
 
 Crochet stores its dialogue in `.yarn` files. These are plain text files, which means you can edit them in any plain text editor (Visual Studio Code is a good option, and we offer a syntax highlighting extension to make it nice to use!)
 
