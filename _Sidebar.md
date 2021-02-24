@@ -1,7 +1,9 @@
-[Yarn Tutorial - Basic](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Basic)
-
-[Yarn Tutorial - Advanced](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Advanced)
+Yarn
+- [Basic Tutorial](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Basic)
+- [Advanced Tutorial](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Tutorial-%E2%80%90-Advanced)
+- [Yarn Syntax Reference](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Syntax)
 
 ***
 
-[Yarn Syntax Reference](https://github.com/FaultyFunctions/Crochet/wiki/Yarn-Syntax)
+Crochet
+- [Usage Guide](https://github.com/FaultyFunctions/Crochet/wiki/Crochet-Usage-Guide)
