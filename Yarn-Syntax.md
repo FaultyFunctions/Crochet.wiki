@@ -1,9 +1,8 @@
-
-Syntax Quick Reference
-Edit this page
-
 This is a quick reference guide for the various syntax you can write in your Yarn files. It is not intended to be a tutorial - see here for that! This document is instead a helpful reference if you’re wondering how a line of Yarn code needs to be structured to work.
-The Basics
+
+&nbsp;
+
+### The Basics ###
 
 Yarn is a programming language designed for dialogue. This means it has to follow some rules, so a computer can make sense of it.
 
@@ -12,12 +11,14 @@ Nodes
 
 Everything in Yarn is a node, and all your dialogue is contained within a node. Your Yarn files might contain multiple nodes or only a single node, but all Yarn has to be part of a node. All nodes have the same basic structure:
 
+```
 header
 ---
 body
 ===
+```
 
-The header is separated from the body by --- (three - symbols on a line by themselves). The node is terminated by === (three = symbols on a line by themselves).
+The header is separated from the body by `---` (three - symbols on a line by themselves). The node is terminated by `===` (three = symbols on a line by themselves).
 
 If you are using a visual editor, these nodes make up the little boxes you see on the canvas.
 Header
