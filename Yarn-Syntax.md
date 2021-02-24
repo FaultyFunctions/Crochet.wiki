@@ -140,10 +140,14 @@ Where should we go next?
 
 This would show the line Where should we go next? and then the options of North, South, East, West.
 Learn more about shortcut options in Controlling Dialogue.
-Shortcut scope
+
+&nbsp;
+
+### Shortcut scope ###
 
 Shortcuts allow you add additional statements below the shortcut to run additional lines, and in many cases is used for setting or updating variables. The new statements have to go below the shortcut option they are a part of and need to be indented relative to the shortcut.
 
+```
 -> North
     It is cold to the north.
 -> South
@@ -153,45 +157,65 @@ Shortcuts allow you add additional statements below the shortcut to run addition
 -> West
 
 You continue your journey.
+```
 
 Different lines will be shown to the player depending on what options they select:
 
-    In the above example if the player selected the North option the dialogue line It is cold to the north would be shown after and then You continue your journey.
-    If they select South or East, they’ll see different lines before You continue your journey
-    If they select West, they’ll only see You continue your journey.
+- In the above example if the player selected the North option the dialogue line It is cold to the north would be shown after and then You continue your journey.
+- If they select South or East, they’ll see different lines before You continue your journey
+- If they select West, they’ll only see You continue your journey.
 
 The indentation must be kept consistent, or else Yarn Spinner won’t be able to work out your intent.
-Shortcut conditionals
+
+&nbsp;
+
+### Shortcut conditionals ###
 
 Shortcuts can also be limited to only be presented if needed. You do this by adding an if statement to the end of the shortcut.
 
+```
 -> Locked Trapdoor <<if $hasKey is true>>
 -> North
 -> South
 -> East
 -> West
+```
 
 In the above example the shortcut Locked Trapdoor will only appear as an option your players can pick if the variable $hasKey is true. If $hasKey is false only the four directions will appear.
-Variables
+
+&nbsp;
+
+### Variables ###
 
 You can store information inside variables.
 
 Variable names are any combination of letters and numbers preceded by the $ symbol. Variable names are case sensitive, so $varName and $varname are two different variables as far as Yarn Spinner is concerned.
 
 Variables are global in scope, so they exist across all nodes across all files. This means you can declare a variable in one file and then later use that variable in another file.
-Values
+
+&nbsp;
+
+# Values #
 
 Variables can hold numbers, text, true and false, or null.
-Setting values
+
+&nbsp;
+
+### Setting values ###
 
 You can set and update values inside of variables using the set operation:
 
+```
 <<set $var to 1>>
+```
 
 The set operation takes the form of the command opening symbol <<, followed immediately by the set keyword, then the variable, $var in our case, then the to keyword, and finally the value you want.
 
 You can also use the = in place of the to keyword if you wish.
-Numbers
+
+&nbsp;
+
+### Numbers ###
 
 Numbers are always decimals (technically, floating point) regardless of what values you give them. This means if you give a variable the value of 1 when you get it back out from Yarn Spinner it will be 1.0.
 Text
@@ -206,6 +230,7 @@ Conditionals are how you can create different branching dialogue and events base
 
 Yarn Spinner will work its way down the conditional until it meets a piece of it it can run and presents the statements for that piece.
 
+```
 <<if $money > 1>>
 	I would like a horse please.
 	<<set $money to $money - 2>>
@@ -216,6 +241,7 @@ Yarn Spinner will work its way down the conditional until it meets a piece of it
 <<else>>
 	Drat, I can't afford anything.
 <<endif>>
+```
 
 Take the above example, if $money happens to be 1 then the line Just a drink thanks. will be shown, but if $money was 5 then the line I would like a horse please. would be shown.
 
@@ -226,7 +252,10 @@ if, elseif, else and endif
 The if statement opens a conditional and is comprised of the << command opening keyword followed immediately by the if keyword, then an expression that controls the if and finally the command close keyword >>.
 
 Any lines that go between the if and the next part of the conditional, so either an elseif, an else, or an endif, is shown if the expression is ultimately true.
-elseif
+
+&nbsp;
+
+### elseif ###
 
 An elseif is an optional part of the conditional and works similar to the if but instead uses the elseif keyword. Each elseif is identical to its if counterpart in structure and you can have as many elseif's as you want, including none.
 
@@ -284,6 +313,8 @@ Yarn Spinner follows a fairly standard order of operations, and falling back to 
     Less than or equals, Greater than or equals, Less than, Greater than
     Equality, Inequality
     Boolean AND, Boolean OR, Boolean XOR
+
+
 
 Commands
 
@@ -353,7 +384,10 @@ The available plural classes for use in plural and ordinal are: zero, one, two, 
 Different plural classes exist in different languages; when localising a line that contains the plural or ordinal format functions, you will need to use the plural classes that apply to your target language.
 
 The rules used to select the plural class for the number are derived from Unicode’s CLDR. The specific rules used at run-time are determined by the text language property on the Dialogue Runner.
-plural
+
+&nbsp;
+
+### plural ###
 
 The plural format function selects text based on the input value’s cardinal plural class.
 
@@ -363,11 +397,15 @@ You have {$apples} [plural {$apples} one="apple" other="apples"]
 
 When the language text of the dialogue runner is set to English, this will render in the following ways:
 
-    $apple == 1: “You have 1 apple”
-    $apple == 2: “You have 2 apples”
-    $apple == 0: “You have 0 apples”
+```
+$apple == 1: “You have 1 apple”
+$apple == 2: “You have 2 apples”
+$apple == 0: “You have 0 apples”
+```
 
-ordinal
+&nbsp;
+
+### ordinal ###
 
 The plural format function selects text based on the input value’s ordinal plural class.
 
@@ -377,12 +415,16 @@ I came in {$race_position}[ordinal {$race_position} one="st" two="nd" few="rd" o
 
 When the language text of the dialogue runner is set to English, this will render in the following ways:
 
-    $race_position == 1: “I came in 1st place!”
-    $race_position == 2: “I came in 2nd place!”
-    $race_position == 3: “I came in 3rd place!”
-    $race_position == 6: “I came in 6th place!”
+```
+$race_position == 1: “I came in 1st place!”
+$race_position == 2: “I came in 2nd place!”
+$race_position == 3: “I came in 3rd place!”
+$race_position == 6: “I came in 6th place!”
+```
 
-Value insertion
+&nbsp;
+
+### Value insertion ###
 
 In a format function’s replacement value, the % character is replaced with the original value that was used to select the appropriate text to use. For example, going back to our “number of apples” example, you can write the line in a way that only causes numbers to appear in the plural case:
 
@@ -390,6 +432,7 @@ You have [plural {$apples} one="an apple" other="% apples"]
 
 In English, this will be rendered as:
 
-    $apple == 1: “You have an apple”
-    $apple == 2: “You have 2 apples”
-
+```
+$apple == 1: “You have an apple”
+$apple == 2: “You have 2 apples”
+```
